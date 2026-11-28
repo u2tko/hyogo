@@ -24,6 +24,7 @@
    - [2026年 知事発言キーワード・アピール軸の推移分析](./kaiken/analysis/2026_rhetoric_shift.md)
 3. **適用ルール・ワークフロー**
    - 全体ルール（README同期）：[repo-readme-sync.md](../.agents/rules/repo-readme-sync.md)
+   - PRレビュー運用ルール：[pr-review.md](./.agents/rules/pr-review.md)
    - 編集方針・最新フォーマット・検証規律：[hyogo-clean-radio.md](../.agents/rules/hyogo-clean-radio.md) / [hyogo-radio-core.md](../.agents/rules/hyogo-radio-core.md)
    - スキル：[hyogo-script-draft](../.agents/skills/hyogo-script-draft/SKILL.md) / [hyogo-archive-analysis](../.agents/skills/hyogo-archive-analysis/SKILL.md)
    - ネタ候補の正本：[stock.md](./stock.md)（台本化前に「準備済み／見送り」を確認し、台本PRに状態更新を含める）
