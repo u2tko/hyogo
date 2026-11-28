@@ -1,0 +1,44 @@
+name: 動き・イベント予定の登録 (Event Watch)
+description: 今後追いたい議会日程・裁判期日・会見・集会などのイベント予定を登録します
+title: "[Event] "
+labels:
+  - event-watch
+body:
+  - type: markdown
+    attributes:
+      value: |
+        今後X上や報道で動きを追いたいイベント・期日を登録します。
+        予定日の前後でAIに確認させ、関連ポストや公式発表の回収漏れを防ぎます。
+  - type: input
+    id: event_date
+    attributes:
+      label: 予定日・時期
+      placeholder: 例: 2026-12-03 または 2026-12月上旬
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: イベント種別
+      options:
+        - 議会・委員会
+        - 知事記者会見・県公式発表
+        - 裁判・司法手続き
+        - 街頭・抗議・集会・デモ
+        - SNS上の動向・その他
+    validations:
+      required: true
+  - type: input
+    id: ref_url
+    attributes:
+      label: 告知ポスト・公式ページ・報道URL
+      placeholder: https://...
+    validations:
+      required: false
+  - type: textarea
+    id: watch_points
+    attributes:
+      label: 追いたいポイント・関連する過去回や候補
+      placeholder: 例: 飯島県議の一般質問で財務検証部会の件が出るか確認。stock.md候補Eと連動。
+    validations:
+      required: true

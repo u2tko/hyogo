@@ -1,0 +1,58 @@
+name: Xポスト・ネタ投函 (X Clip)
+description: X（Twitter）で見つけたポストや動きを、裏取り・ネタ化候補として投函します
+title: "[X] "
+labels:
+  - x-clip
+  - triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        スマホやPCで見つけた気になるポストを放り込むための投函箱です。
+        ※XのURLは外部から本文を取得できない場合があるため、**本文コピペやスクリーンショット**を貼るとAIの裏取りがスムーズになります。
+        ※一般個人・私人の特定や晒しにならないようご配慮ください。
+  - type: input
+    id: url
+    attributes:
+      label: ポストURL（または関連記事URL）
+      placeholder: https://x.com/...
+    validations:
+      required: false
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: 発信者・出所の区分
+      options:
+        - 未確認・AIに判定させる
+        - 公人・公式アカウント（知事・県議・県公式・政党など）
+        - 報道機関・記者アカウント
+        - 当事者・関係者の公的発信
+        - 一般アカウント・匿名投稿（受け止め参考／要一次裏取り）
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: ポスト本文・画像（スクショ貼付）・引用元メモ
+      description: テキストのコピペ、スクショ画像のドラッグ＆ドロップ（スマホアプリからは写真添付）、Grok検索結果などを貼ってください。
+      placeholder: |
+        投稿者：
+        投稿日時：
+        本文：
+    validations:
+      required: true
+  - type: input
+    id: original_date
+    attributes:
+      label: 元の出来事・引用記事の日付（わかる範囲で）
+      description: 過去の動画・旧記事が最近のように再拡散されているケースを防ぐためのメモです。
+      placeholder: 例: 2026-11-28（不明なら空欄でOK）
+    validations:
+      required: false
+  - type: textarea
+    id: angle
+    attributes:
+      label: 気になった点・違和感・繋げたいテーマ
+      placeholder: 例: 11/25会見の発言とズレていないか／12月議会や過去回と繋げられそう
+    validations:
+      required: false

@@ -13,6 +13,7 @@
 | `2026-11/` | 2026年11月期の配信原稿（28本） | — |
 | `outline/` | 初期設計・テンプレート資料（4本 ※現行標準は2026年11月完成形） | — |
 | `stock.md` | 手持ちネタ（候補）の管理正本。状態・芯・裏取り状況・見送り理由を保持 | — |
+| `.github/ISSUE_TEMPLATE/` | スマホ・PCからXポストやイベント予定を投函するGitHub Issueフォーム（`x-clip` / `event-watch`） | [x-clip.yml](./.github/ISSUE_TEMPLATE/x-clip.yml) / [event-watch.yml](./.github/ISSUE_TEMPLATE/event-watch.yml) |
 
 ## AI・執筆時の主な参照先
 
@@ -26,5 +27,6 @@
    - 全体ルール（README同期）：[repo-readme-sync.md](../.agents/rules/repo-readme-sync.md)
    - PRレビュー運用ルール：[pr-review.md](./.agents/rules/pr-review.md)
    - 編集方針・最新フォーマット・検証規律：[hyogo-clean-radio.md](../.agents/rules/hyogo-clean-radio.md) / [hyogo-radio-core.md](../.agents/rules/hyogo-radio-core.md)
-   - スキル：[hyogo-script-draft](../.agents/skills/hyogo-script-draft/SKILL.md) / [hyogo-archive-analysis](../.agents/skills/hyogo-archive-analysis/SKILL.md)
+   - スキル：[hyogo-script-draft](../.agents/skills/hyogo-script-draft/SKILL.md) / [hyogo-archive-analysis](../.agents/skills/hyogo-archive-analysis/SKILL.md) / [x-clip-triage](./.agents/skills/x-clip-triage/SKILL.md)
+   - X（Twitter）収集・Grok定型プロンプト：[grok-prompts.md](./.agents/skills/x-clip-triage/resources/grok-prompts.md)
    - ネタ候補の正本：[stock.md](./stock.md)（台本化前に「準備済み／見送り」を確認し、台本PRに状態更新を含める）

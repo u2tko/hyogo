@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 手持ちネタ正本（stock.md）を確認
+    url: https://github.com/u2tko/hyogo/blob/main/stock.md
+    about: すでに候補化済み・見送り済みのネタと重複していないか確認できます
