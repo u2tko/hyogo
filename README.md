@@ -11,6 +11,7 @@
 | `2026-09/` | 2026年9月期の配信原稿（12本） | — |
 | `2026-10/` | 2026年10月期の配信原稿（13本） | — |
 | `2026-11/` | 2026年11月期の配信原稿（28本） | — |
+| `2026-12/` | 2026年12月期の配信原稿 | — |
 | `outline/` | 初期設計・テンプレート資料（4本 ※現行標準は2026年11月完成形） | — |
 | `stock.md` | 手持ちネタ（候補）の管理正本。状態・芯・裏取り状況・見送り理由を保持 | — |
 | `.github/ISSUE_TEMPLATE/` | スマホ・PCからXポストやイベント予定を投函するGitHub Issueフォーム（`x-clip` / `event-watch`） | [x-clip.yml](./.github/ISSUE_TEMPLATE/x-clip.yml) / [event-watch.yml](./.github/ISSUE_TEMPLATE/event-watch.yml) |
