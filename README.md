@@ -38,7 +38,7 @@
 1. **投函する（スマホ／PC）**
    - Xポスト・話題の投函：[X Clip フォーム](https://github.com/u2tko/hyogo/issues/new?template=x-clip.yml)（URLとあわせて**スクショ画像や本文コピペ**を貼ると確実です）
    - 議会・裁判・会見などの予定登録：[Event Watch フォーム](https://github.com/u2tko/hyogo/issues/new?template=event-watch.yml)
-2. **AIで回収・裏取りする**
-   - チャットで「未処理の `x-clip` を確認して」「`event-watch` の直近予定を見て」と指示すると、AIが発信者属性・元の日付・報道や [kaiken/2026/](./kaiken/2026/README.md) との照合・[stock.md](./stock.md) や [年表](./analysis/2024-2026_timeline_and_incidents.md) との重複点検を行います。
-3. **判定を反映して台本化する**
-   - 採用候補（`verified`）を [stock.md](./stock.md) へ登録し、台本化する際は [hyogo-script-draft](./.agents/skills/hyogo-script-draft/SKILL.md) の壁打ち・執筆フローへ進みます。条件付き保留は `pending-source`、不採用は `dropped` を付けてクローズします。
+2. **AIで回収・裏取りする（途中経過は Issue で管理）**
+   - チャットで「未処理の `x-clip` を確認して」「`event-watch` の直近予定を見て」と指示すると、AIが発信者属性・元の日付・報道や [kaiken/2026/](./kaiken/2026/README.md) との照合・[stock.md](./stock.md) や [年表](./analysis/2024-2026_timeline_and_incidents.md) との重複点検を行い、結果を Issue コメントとラベル（`verified` / `pending-source` / `dropped`）へ記録します。
+3. **台本PRにあわせて `stock.md` を更新する**
+   - 途中の裏取りは Issue 上で完結させ、[stock.md](./stock.md) の更新は原則として台本（[hyogo-script-draft](./.agents/skills/hyogo-script-draft/SKILL.md)）を作成するPRに含めて行います（不採用・見送りは `dropped` を付けてクローズし、残すべき見送り例は区切りの良いタイミングで反映）。

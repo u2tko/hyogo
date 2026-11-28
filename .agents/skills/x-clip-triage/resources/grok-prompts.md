@@ -21,6 +21,7 @@ GitHub Issues（`x-clip` / `event-watch`）へ日々の動きやポストを素�
    - （iPhoneの「ショートカット」アプリを使う場合、Xの共有シートからURLを受け取り、`https://github.com/u2tko/hyogo/issues/new?template=x-clip.yml&url=<URLエンコード済みURL>` を開くようにすると、URL欄まで自動入力された状態でフォームが開きます）
 4. **あとでAIにまとめて処理させる**
    - チャットで「未処理の `x-clip` を確認して」「`event-watch` の直近予定を見て」と頼めば、AI（`x-clip-triage` スキル）が日付検証・過去回照合・裏取りをまとめて行います。
+   - 途中の裏取り追記は Issue コメント上で完結させ、`stock.md` の更新は原則として台本を作成するPRに含めて行います。
 
 ---
 
