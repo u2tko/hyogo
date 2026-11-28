@@ -30,3 +30,15 @@
    - スキル：[hyogo-script-draft](../.agents/skills/hyogo-script-draft/SKILL.md) / [hyogo-archive-analysis](../.agents/skills/hyogo-archive-analysis/SKILL.md) / [x-clip-triage](./.agents/skills/x-clip-triage/SKILL.md)
    - X（Twitter）収集・Grok定型プロンプト：[grok-prompts.md](./.agents/skills/x-clip-triage/resources/grok-prompts.md)
    - ネタ候補の正本：[stock.md](./stock.md)（台本化前に「準備済み／見送り」を確認し、台本PRに状態更新を含める）
+
+## X（Twitter）ネタ収集・イベント追跡の使い方
+
+スマホやPCで見つけたXのポストや今後の予定は、GitHub Issues を投函箱にして回収・裏取り・台本化につなぎます（詳細は [grok-prompts.md](./.agents/skills/x-clip-triage/resources/grok-prompts.md) および [x-clip-triage/SKILL.md](./.agents/skills/x-clip-triage/SKILL.md)）。
+
+1. **投函する（スマホ／PC）**
+   - Xポスト・話題の投函：[X Clip フォーム](https://github.com/u2tko/hyogo/issues/new?template=x-clip.yml)（URLとあわせて**スクショ画像や本文コピペ**を貼ると確実です）
+   - 議会・裁判・会見などの予定登録：[Event Watch フォーム](https://github.com/u2tko/hyogo/issues/new?template=event-watch.yml)
+2. **AIで回収・裏取りする**
+   - チャットで「未処理の `x-clip` を確認して」「`event-watch` の直近予定を見て」と指示すると、AIが発信者属性・元の日付・報道や [kaiken/2026/](./kaiken/2026/README.md) との照合・[stock.md](./stock.md) や [年表](./analysis/2024-2026_timeline_and_incidents.md) との重複点検を行います。
+3. **判定を反映して台本化する**
+   - 採用候補（`verified`）を [stock.md](./stock.md) へ登録し、台本化する際は [hyogo-script-draft](./.agents/skills/hyogo-script-draft/SKILL.md) の壁打ち・執筆フローへ進みます。条件付き保留は `pending-source`、不採用は `dropped` を付けてクローズします。
