@@ -17,6 +17,7 @@ hyogo/kaiken/
 ├── draft/                     # 公式議事録公開前のAI書き起こしドラフト（ネタ出し・論点整理用）
 │   └── README.md              # ドラフトの運用ルール・命名規則
 ├── analysis/                  # 会見議事録の横断分析レポート（一次資料とは分離）
+│   ├── 2025fy_expression_comparison.md   # 2025年度 答弁表現（回避・定型系 vs 検証・謝罪系）の案件別比較分析
 │   ├── 2026_rhetoric_shift.md            # 2026年 前半・中盤・後半のキーワード／アピール軸推移分析
 │   ├── 2026_contradictions_and_shifts.md # 2026年 テーマ別・知事答弁の変遷と整合性検証リスト
 │   ├── 2026_evasion_patterns.md          # 2026年 知事答弁の回避パターン分類・傾向分析
@@ -45,6 +46,7 @@ hyogo/kaiken/
 ## 横断分析レポート
 
 - [横断分析レポート索引・配信テーマ別活用ガイド](./analysis/README.md)
+- [2025年度 答弁表現（回避・定型系 vs 検証・謝罪系）の案件別比較分析](./analysis/2025fy_expression_comparison.md)
 - [2026年 知事発言キーワード・アピール軸の推移分析](./analysis/2026_rhetoric_shift.md)
 - [2026年 テーマ別・知事答弁の変遷と整合性検証リスト](./analysis/2026_contradictions_and_shifts.md)
 - [2026年 知事答弁の回避パターン分類・傾向分析](./analysis/2026_evasion_patterns.md)
