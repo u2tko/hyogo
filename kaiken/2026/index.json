@@ -873,5 +873,24 @@
     ],
     "char_count": 11,
     "filename": "2026-11-25.md"
+  },
+  {
+    "title": "知事記者会見（2026年12月2日（水曜日））",
+    "date": "2026-12-02",
+    "weekday": "水曜日",
+    "category": "定例会見",
+    "source_url": "https://web.pref.hyogo.lg.jp/governor/g_kaiken20261202.html",
+    "page_id": "141235",
+    "updated": "2026-12-02",
+    "video_url": "https://youtube.com/live/DwT8ETihcns",
+    "transcript_status": "公開済",
+    "has_redaction_notice": false,
+    "official_notes": [],
+    "presentation_items": [
+      "集まるみつかるワーク・ル・ひょうご（SNS活用による就労マッチング）の機能強化",
+      "国際シンポジウムの開催「大丹波地域におけるネイチャーポジティブの実現と社会・経済への貢献について考える」"
+    ],
+    "char_count": 29292,
+    "filename": "2026-12-02.md"
   }
 ]
