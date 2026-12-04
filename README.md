@@ -27,6 +27,7 @@
 3. **適用ルール・ワークフロー**
    - 全体ルール（README同期）：[repo-readme-sync.md](../.agents/rules/repo-readme-sync.md)
    - PRレビュー運用ルール：[pr-review.md](./.agents/rules/pr-review.md)
+   - Issue起点PR運用ルール：[github-pr-issue.md](./.agents/rules/github-pr-issue.md)
    - 編集方針・最新フォーマット・検証規律：[hyogo-clean-radio.md](../.agents/rules/hyogo-clean-radio.md) / [hyogo-radio-core.md](../.agents/rules/hyogo-radio-core.md)
    - スキル：[hyogo-script-draft](../.agents/skills/hyogo-script-draft/SKILL.md) / [hyogo-archive-analysis](../.agents/skills/hyogo-archive-analysis/SKILL.md) / [x-clip-triage](./.agents/skills/x-clip-triage/SKILL.md)
    - X（Twitter）収集・Grok定型プロンプト：[grok-prompts.md](./.agents/skills/x-clip-triage/resources/grok-prompts.md)

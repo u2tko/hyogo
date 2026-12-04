@@ -58,7 +58,7 @@ description: >-
 
 1. **Issue コメント記録**：`gh issue comment <number> --body "..."` で裏取り結果・参照元・未確認点（発火条件）・関連過去回・判定を残す。追加の裏取りや音声確認を進めた場合も、まずは対象 Issue へコメント追記する。
 2. **ラベル更新・クローズ**：
-   - 採用候補：`triage` / `pending-source` を外し `verified` を付与（Open 維持のまま壁打ち・台本化へ進み、台本PRマージ後にクローズ）。
+   - 採用候補：`triage` / `pending-source` を外し `verified` を付与（Open 維持のまま壁打ち・台本化へ進み、台本PRの本文に `Closes #<number>` を含めてマージ時に自動クローズさせる）。
    - 条件付き保留：`triage` を外し `pending-source` を付与（Open 維持）。
    - 見送り：`triage` を外し `dropped` を付与して `gh issue close <number>` でクローズ。
 3. **`stock.md` への反映タイミング**：
