@@ -22,7 +22,8 @@ hyogo/kaiken/
 │   ├── 2026_contradictions_and_shifts.md # 2026年 テーマ別・知事答弁の変遷と整合性検証リスト
 │   ├── 2026_evasion_patterns.md          # 2026年 知事答弁の回避パターン分類・傾向分析
 │   ├── 2026_deadlock_scenes.md           # 2026年 質疑応答の膠着場面トップ5分析
-│   └── 2025-2026fy_reframing_patterns.md # 2025〜2026年度 「AというよりもB」リフレーミング型答弁の構造分析
+│   ├── 2025-2026fy_reframing_patterns.md # 2025〜2026年度 「AというよりもB」リフレーミング型答弁の構造分析
+│   └── 2025-2026_contradictions_and_topic_map.md # 2025〜2026年12月 知事発言の矛盾・転換 統合整理＆過去配信照合マップ
 └── external/                  # 外部団体・第三者による書き起こし等の補助資料（公式一次資料と分離）
     └── seijou-ni-modosu-kai/  # 任意団体「兵庫県政を正常に戻す会」の書き起こしPDF・差分メモ
 ```
@@ -53,6 +54,7 @@ hyogo/kaiken/
 - [2026年 知事答弁の回避パターン分類・傾向分析](./analysis/2026_evasion_patterns.md)
 - [2026年 質疑応答の膠着場面トップ5分析](./analysis/2026_deadlock_scenes.md)
 - [2025〜2026年度 「AというよりもB」リフレーミング型答弁の構造分析](./analysis/2025-2026fy_reframing_patterns.md)
+- [2025〜2026年12月 知事発言の矛盾・転換 統合整理＆過去配信照合マップ](./analysis/2025-2026_contradictions_and_topic_map.md)
 
 ## 外部書き起こし・補助資料
 
