@@ -12,6 +12,7 @@
 | [2026_evasion_patterns.md](./2026_evasion_patterns.md) | **知事答弁の回避パターン分類・傾向分析**（4パターン分類・テーマ別・報道機関別の交絡検証） | 実質答弁 2,877ターン（回避指標該当 773件／強回避 439件） |
 | [2026_deadlock_scenes.md](./2026_deadlock_scenes.md) | **質疑応答の膠着場面トップ5分析**（重要度順・連続往復の経過・知事側対応の特徴） | 複数往復ブロック 458件から重要度順トップ5を抽出 |
 | [2025-2026fy_reframing_patterns.md](./2025-2026fy_reframing_patterns.md) | **「AというよりもB」リフレーミング型答弁の構造分析**（出現カテゴリ4分類・機能・県民と記者のジレンマ） | 2025年度49回＋2026年度公開済31回（計80回） |
+| [2025-2026_contradictions_and_topic_map.md](./2025-2026_contradictions_and_topic_map.md) | **2025〜2026年12月 知事発言の矛盾・転換 統合整理＆過去配信照合マップ**（12項目の整理＋配信67本・`stock.md` 照合＋新規編成6本） | 2025〜2026年公式会見録＋12/9ドラフト／配信原稿67本・`stock.md` |
 
 ## 配信テーマ別の活用早見表
 
@@ -28,14 +29,17 @@
 - **財政運営・起債許可団体転落・県債残高**
   - [2026_deadlock_scenes.md](./2026_deadlock_scenes.md)（第4位：7/29・8/19「ストック vs フロー」と財政課長委任）
   - [2026_contradictions_and_shifts.md](./2026_contradictions_and_shifts.md)（#7：用先債「主な要因」と財政課長答弁のズレ・非対称性）
+  - [2025-2026_contradictions_and_topic_map.md](./2025-2026_contradictions_and_topic_map.md)（⑤「私が解消→うろ覚え・ボトムアップ」主語移動、⑫-a 県庁舎500億円公約の基準すり替え）
   - [2026_evasion_patterns.md](./2026_evasion_patterns.md)（財政テーマ特有の「④未来志向転換」型長文すり替え）
 - **知事の姿勢・説明責任の総括回（「今年の県政」「会見のあり方」等）**
   - [2025fy_expression_comparison.md](./2025fy_expression_comparison.md)（2025年度通年：案件カテゴリ別の回避・定型系 vs 検証・謝罪系の定量比較と原文対比）
   - [2026_evasion_patterns.md](./2026_evasion_patterns.md)（4つの回避パターン全体像、テーマ別10倍差、記者クラブ加盟／非加盟の交絡検証）
   - [2026_rhetoric_shift.md](./2026_rhetoric_shift.md)（通年でのアピール軸の転換：前向き投資→財政・行革→秩序・平穏）
   - [2025-2026fy_reframing_patterns.md](./2025-2026fy_reframing_patterns.md)（「AというよりもB」で問いの土俵をずらす答弁構造、実務的機能、記者・県民の受け止め分岐）
+  - [2025-2026_contradictions_and_topic_map.md](./2025-2026_contradictions_and_topic_map.md)（2025〜2026年12月の矛盾・転換12項目と過去配信67本の消化状況・新規ネタ編成マップ）
 - **抗議活動への対応・ヘイトスピーチ・市町連携・情報漏えい**
   - [2026_contradictions_and_shifts.md](./2026_contradictions_and_shifts.md)（#4：情報漏えい決裁と不起訴の丸め込み、#5：抗議批判とヘイト対応の非対称、#6：市町連携の言行ギャップ）
+  - [2025-2026_contradictions_and_topic_map.md](./2025-2026_contradictions_and_topic_map.md)（⑥「不正の目的」見解分裂、⑦「起訴猶予」二重解釈、⑧「決裁権者」と「当事者」の分離、⑫-b 地域づくり懇話会）
 
 ## 記事（配信原稿）に回す際の注意点
 
